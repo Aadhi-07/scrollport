@@ -14,12 +14,12 @@ const vercettiFont = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Mohit Virli ✌️",
-  description: "A frontend developer by profession, a creative at heart.",
-  keywords: "Mohit Virli, Frontend Engineer, React Developer, Three.js, Creative Developer, Web Development, Angular, JavaScript, TypeScript, Portfolio",
-  authors: [{ name: "Mohit Virli" }],
-  creator: "Mohit Virli",
-  publisher: "Mohit Virli",
+  title: "Aadhi J | AI Engineer",
+  description: "Cinematic portfolio of Aadhi J, an AI Engineer creating intelligent architectures.",
+  keywords: "Aadhi J, AI Engineer, Machine Learning, Deep Learning, Neural Networks, MLOps, Data Engineering, Python, Portfolio",
+  authors: [{ name: "Aadhi J" }],
+  creator: "Aadhi J",
+  publisher: "Aadhi J",
   formatDetection: {
     email: false,
     address: false,
@@ -36,17 +36,17 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
-    url: "https://mohitvirli.github.io",
-    siteName: "Mohit Virli's Portfolio",
+    title: "Aadhi J - AI Engineer",
+    description: "Cinematic portfolio of Aadhi J, an AI Engineer creating intelligent architectures.",
+    url: "https://aadhi-portfolio-nine.vercel.app",
+    siteName: "Aadhi J's Portfolio",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Virli - Frontend Engineer",
-    description: "Frontend engineer by profession, creative at heart.",
+    title: "Aadhi J - AI Engineer",
+    description: "Cinematic portfolio of Aadhi J, an AI Engineer creating intelligent architectures.",
   },
   verification: {
     google: "GsRYY-ivL0F_VKkfs5KAeToliqz0gCrRAJKKmFkAxBA",
@@ -72,7 +72,7 @@ export default function RootLayout({
       >
         {children}
       </body>
-      <GoogleAnalytics gaId={'G-7WD4HM3XRE'}/>
+      <GoogleAnalytics gaId={'G-7WD4HM3XRE'} />
     </html>
   );
 }
